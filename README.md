@@ -1,4 +1,4 @@
-# STREAK (V12)
+# STREAK
 
 Play locally using index.html or deploy index.html to GitHub Pages or another HTTPS static host for private multiplayer. All players should use this version.
 
