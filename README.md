@@ -1,5 +1,7 @@
 # STREAK
 
+https://rio7roy.github.io/Streak/
+
 Play locally using index.html or deploy index.html to GitHub Pages or another HTTPS static host for private multiplayer. All players should use this version.
 
 The start menu offers rider name, bot practice, room creation and room-code joining. Expand Match settings for mode, duration, bot count and control override. Defaults: free for all, 5 minutes, 3 bots, automatic controls.
